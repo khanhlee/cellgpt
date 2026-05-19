@@ -1,0 +1,4 @@
+"temperature","n_clusters","n_runs","content_consistency","content_fleiss_kappa","score_mean","score_avg_sd","score_icc21","score_pairwise_wkappa"
+0,467,20,0.9564,0.9334,0.5967,0.0164,0.9627,0.9649
+0.5,467,20,0.8557,0.7763,0.5903,0.062,0.8715,0.8735
+1,467,20,0.6974,0.5545,0.5746,0.1181,0.7605,0.7486

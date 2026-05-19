@@ -1,0 +1,47 @@
+section,comparison,analysis_unit,test,n_pairs_or_blocks (7-dataset level; 34-tissue level),Friedman_chi2,p_raw,multiple_testing_correction,p_adjusted,significant_at_0_05,notes,W
+different_factors,Gene number overall: 10 vs 20 vs 30,dataset,Friedman test,7,0.857142857142847,0.6514390575310589,not applied,,FALSE,Complete-case datasets only,
+different_factors,Gene number pairwise: 10 vs 20,dataset,Wilcoxon signed-rank,7,,0.46875,Holm,1,FALSE,,9
+different_factors,Gene number pairwise: 10 vs 30,dataset,Wilcoxon signed-rank,7,,0.46875,Holm,1,FALSE,,9
+different_factors,Gene number pairwise: 20 vs 30,dataset,Wilcoxon signed-rank,7,,0.8125,Holm,1,FALSE,,12
+different_factors,Differential test: Wilcoxon vs t-test,dataset,Wilcoxon signed-rank,4,,0.125,not applied,,FALSE,,0
+different_factors,Prompt strategy overall: 5 strategies,dataset,Friedman test,7,7.737226277372247,0.10169226675439103,not applied,,FALSE,Complete-case datasets only,
+different_factors,Prompt pairwise: basic vs chain-of-thought,dataset,Wilcoxon signed-rank,7,,0.6875,Holm,1,FALSE,,11
+different_factors,Prompt pairwise: basic vs repeated prompt,dataset,Wilcoxon signed-rank,7,,0.046875,Holm,0.375,FALSE,,2
+different_factors,Prompt pairwise: basic vs role,dataset,Wilcoxon signed-rank,7,,0.296875,Holm,1,FALSE,,7
+different_factors,Prompt pairwise: basic vs structured,dataset,Wilcoxon signed-rank,7,,0.8125,Holm,1,FALSE,,12
+different_factors,Prompt pairwise: chain-of-thought vs repeated prompt,dataset,Wilcoxon signed-rank,7,,0.03125,Holm,0.28125,FALSE,,0
+different_factors,Prompt pairwise: chain-of-thought vs role,dataset,Wilcoxon signed-rank,7,,1,Holm,1,FALSE,,10
+different_factors,Prompt pairwise: chain-of-thought vs structured,dataset,Wilcoxon signed-rank,7,,0.375,Holm,1,FALSE,,8
+different_factors,Prompt pairwise: repeated prompt vs role,dataset,Wilcoxon signed-rank,7,,0.015625,Holm,0.15625,FALSE,,0
+different_factors,Prompt pairwise: repeated prompt vs structured,dataset,Wilcoxon signed-rank,7,,0.578125,Holm,1,FALSE,,10
+different_factors,Prompt pairwise: role vs structured,dataset,Wilcoxon signed-rank,7,,0.21875,Holm,1,FALSE,,4
+sensitivity_analysis,Gene number overall: 10 vs 20 vs 30,dataset+tissue,Friedman test,34,3.7656250000000178,0.15216154902484155,not applied,,FALSE,Sensitivity analysis; tissues within dataset are not fully independent,
+sensitivity_analysis,Gene number pairwise: 10 vs 20,dataset+tissue,Wilcoxon signed-rank,34,,0.04536687725974634,Holm,0.13610063177923903,FALSE,Sensitivity analysis,168.5
+sensitivity_analysis,Gene number pairwise: 10 vs 30,dataset+tissue,Wilcoxon signed-rank,34,,0.3172221102723983,Holm,0.6344442205447967,FALSE,Sensitivity analysis,239
+sensitivity_analysis,Gene number pairwise: 20 vs 30,dataset+tissue,Wilcoxon signed-rank,34,,0.40713146485102125,Holm,0.6344442205447967,FALSE,Sensitivity analysis,154.5
+sensitivity_analysis,Differential test: Wilcoxon vs t-test,dataset+tissue,Wilcoxon signed-rank,24,,0.16178664110148655,not applied,,FALSE,Sensitivity analysis,92
+sensitivity_analysis,Prompt strategy overall: 5 strategies,dataset+tissue,Friedman test,34,13.66037735849054,0.008461726293569501,not applied,,TRUE,Sensitivity analysis,
+sensitivity_analysis,Prompt pairwise: basic vs chain-of-thought,dataset+tissue,Wilcoxon signed-rank,34,,0.8863287294050969,Holm,1,FALSE,Sensitivity analysis,272.5
+sensitivity_analysis,Prompt pairwise: basic vs repeated prompt,dataset+tissue,Wilcoxon signed-rank,34,,0.006091383694495982,Holm,0.05482245325046384,FALSE,Sensitivity analysis,127
+sensitivity_analysis,Prompt pairwise: basic vs role,dataset+tissue,Wilcoxon signed-rank,34,,0.3778608888963606,Holm,1,FALSE,Sensitivity analysis,203
+sensitivity_analysis,Prompt pairwise: basic vs structured,dataset+tissue,Wilcoxon signed-rank,34,,0.21099909144671902,Holm,1,FALSE,Sensitivity analysis,210.5
+sensitivity_analysis,Prompt pairwise: chain-of-thought vs repeated prompt,dataset+tissue,Wilcoxon signed-rank,34,,0.02986532985716157,Holm,0.209057309000131,FALSE,Sensitivity analysis,74
+sensitivity_analysis,Prompt pairwise: chain-of-thought vs role,dataset+tissue,Wilcoxon signed-rank,34,,0.6113098404717306,Holm,1,FALSE,Sensitivity analysis,194
+sensitivity_analysis,Prompt pairwise: chain-of-thought vs structured,dataset+tissue,Wilcoxon signed-rank,34,,0.7326568349097614,Holm,1,FALSE,Sensitivity analysis,188
+sensitivity_analysis,Prompt pairwise: repeated prompt vs role,dataset+tissue,Wilcoxon signed-rank,34,,0.0012650771757957353,Holm,0.012650771757957353,TRUE,Sensitivity analysis,83.5
+sensitivity_analysis,Prompt pairwise: repeated prompt vs structured,dataset+tissue,Wilcoxon signed-rank,34,,0.013896327135236045,Holm,0.11117061708188836,FALSE,Sensitivity analysis,132.5
+sensitivity_analysis,Prompt pairwise: role vs structured,dataset+tissue,Wilcoxon signed-rank,34,,0.7915312926790432,Holm,1,FALSE,Sensitivity analysis,178
+different_anno_methods,GPT-series overall: GPT-3.5 vs GPT-4 vs GPT-4o vs GPT-5,dataset,Friedman test,10,15.606741573033693,0.0013651443024732808,not applied,,TRUE,,
+different_anno_methods,GPT-series pairwise: gpt3.5_agreement vs gpt4_agreement,dataset,Wilcoxon signed-rank,10,,0.0078125,Holm,0.03125,TRUE,,1
+different_anno_methods,GPT-series pairwise: gpt3.5_agreement vs gpt4o_agreement,dataset,Wilcoxon signed-rank,10,,0.00390625,Holm,0.0234375,TRUE,,0
+different_anno_methods,GPT-series pairwise: gpt3.5_agreement vs gpt5_agreement,dataset,Wilcoxon signed-rank,10,,0.00390625,Holm,0.0234375,TRUE,,0
+different_anno_methods,GPT-series pairwise: gpt4_agreement vs gpt4o_agreement,dataset,Wilcoxon signed-rank,10,,0.8203125,Holm,0.9921875,FALSE,,20
+different_anno_methods,GPT-series pairwise: gpt4_agreement vs gpt5_agreement,dataset,Wilcoxon signed-rank,10,,0.49609375,Holm,0.9921875,FALSE,,16
+different_anno_methods,GPT-series pairwise: gpt4o_agreement vs gpt5_agreement,dataset,Wilcoxon signed-rank,10,,0.078125,Holm,0.234375,FALSE,,5
+different_anno_methods,"All methods overall: GPT-3.5, GPT-4, GPT-4o, GPT-5, SingleR, ScType",dataset,Friedman test,7,23.82096069868995,0.00023500392545597708,not applied,,TRUE,Only datasets with complete values for all 6 methods,
+different_anno_methods,LLM vs conventional: gpt4_agreement vs SingleR_agreement,dataset,Wilcoxon signed-rank,7,,0.015625,Holm,0.09375,FALSE,,0
+different_anno_methods,LLM vs conventional: gpt4_agreement vs ScType_agreement,dataset,Wilcoxon signed-rank,7,,0.015625,Holm,0.09375,FALSE,,0
+different_anno_methods,LLM vs conventional: gpt4o_agreement vs SingleR_agreement,dataset,Wilcoxon signed-rank,7,,0.078125,Holm,0.09375,FALSE,,3
+different_anno_methods,LLM vs conventional: gpt4o_agreement vs ScType_agreement,dataset,Wilcoxon signed-rank,7,,0.015625,Holm,0.09375,FALSE,,0
+different_anno_methods,LLM vs conventional: gpt5_agreement vs SingleR_agreement,dataset,Wilcoxon signed-rank,7,,0.03125,Holm,0.09375,FALSE,,1
+different_anno_methods,LLM vs conventional: gpt5_agreement vs ScType_agreement,dataset,Wilcoxon signed-rank,7,,0.015625,Holm,0.09375,FALSE,,0
